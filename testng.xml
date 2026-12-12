@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Hotel Booking Hybrid Automation Suite">
+    <test name="API and UI Cucumber Tests">
+        <classes>
+            <class name="com.hotelbooking.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
